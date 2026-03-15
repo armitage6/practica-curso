@@ -1,0 +1,212 @@
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+  /*1 rem = a 10px*/
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+/*Global*/
+
+body {
+  font-family: "Raleway", sans-serif;
+  font-size: 1.6rem;
+  line-height: 2;
+  /*Base de 15 px*/
+  background: #e589fa;
+  background: linear-gradient(90deg, rgba(229, 137, 250, 1) 5%, rgba(31, 31, 184, 1) 100%);
+}
+
+h1,
+h2,
+h3 {
+
+  margin: 0 0 5rem 0;
+  font-family: "Playfair", serif;
+}
+
+
+h1 {
+  font-size: 5rem;
+}
+
+h2 {
+  font-size: 4rem;
+}
+
+h3 {
+  font-size: 3rem;
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+
+img {
+  /*Esto sirve para la imagen ya que le dice que solo tome el 100% del div o contenedor en el que se encuentra*/
+  max-width: 100%;
+
+  /*Cubre todo el ancho con el max-whit pero le falta en altura asi que eso se arregla con display block*/
+  display: block;
+}
+
+
+.btn {
+  background-color: #8cbc00;
+  display: block;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: 900;
+  padding: 1rem;
+  transition: background-color .3s ease;
+  text-align: center;
+  border: none;
+}
+
+.btn:hover {
+  background-color: #769c02;
+  cursor: pointer;
+}
+
+/**Utilidades**/
+
+.text-center {
+  text-align: center;
+}
+
+
+.container {
+  max-width: 130rem;
+  margin: 0 auto;
+}
+
+.main {
+  height: 100vh;
+  display: flex;
+
+  align-items: center;
+}
+
+
+
+.container-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+}
+
+
+
+.form-content {
+  background-color: #fff;
+}
+
+.container-img img {
+  object-fit: cover;
+  height: 100%;
+}
+
+.form-content {
+  padding: 9rem;
+}
+
+.form-content h3,
+.form-content p {
+  margin: 0;
+
+}
+
+
+.container-text h3 {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.container-text p {
+  color: #656565;
+}
+
+.container-text {
+  margin-bottom: 2rem;
+}
+
+.input-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 2rem;
+
+}
+
+
+
+.field {
+  margin-top: 1rem;
+}
+
+.field input[type="text"],
+.field input[type="tel"],
+.field input[type="email"],
+.field input[type="password"],
+.field select {
+  padding: 1rem;
+  border: 1px solid #e1e1e1;
+  width: 100%;
+}
+
+.field:last-of-type {
+  grid-column: 1/3;
+}
+
+.Checkbox p {
+  margin: 0;
+  display: inline;
+  color: #656565;
+}
+
+.color-blue {
+  color: #1b7ee9;
+}
+
+.btn-submit {
+  background-color: #1b7ee9;
+  border: none;
+  color: #fff;
+  padding: 1rem;
+  display: block;
+  text-transform: uppercase;
+  font-weight: 900;
+  text-align: center;
+  transition: background-color .3s ease;
+  width: 100%;
+}
+
+.btn-submit:hover {
+  background-color: #0b519c;
+  cursor: pointer;
+}
+
+.container-btn {
+  margin-top: 3rem;
+  width: 20rem;
+}
+
+.error {
+  background-color: red;
+  color: #fff;
+  padding: .5rem;
+  width: 20rem;
+
+  margin: 1rem auto !important;
+  text-align: center;
+  font-weight: 400;
+}
+
+.opacity {
+  opacity: 0.5;
+}

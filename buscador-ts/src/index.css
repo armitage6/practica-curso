@@ -1,0 +1,130 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /*1 rem = a 10px*/
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+/*Global*/
+
+body {
+
+    font-size: 1.6rem;
+    line-height: 2;
+    /*Base de 15 px*/
+
+    /* Color de respaldo para navegadores antiguos */
+    background: #AC8766;
+
+    /* Sintaxis estándar */
+    background: linear-gradient(90deg, #709ec2 0%, #001326 100%);
+    color: #fff;
+}
+
+
+h1,
+h2,
+h3 {
+
+    margin: 0 0 5rem 0;
+}
+
+
+h1 {
+    font-size: 5rem;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+img {
+    /*Esto sirve para la imagen ya que le dice que solo tome el 100% del div o contenedor en el que se encuentra*/
+    max-width: 100%;
+
+    /*Cubre todo el ancho con el max-whit pero le falta en altura asi que eso se arregla con display block*/
+    display: block;
+}
+
+
+.btn {
+    background-color: #8cbc00;
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background-color .3s ease;
+    text-align: center;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #769c02;
+    cursor: pointer;
+}
+
+/**Utilidades**/
+
+.text-center {
+    text-align: center;
+}
+
+
+.container {
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+
+.text-margin-top {
+    margin-top: 5rem;
+}
+
+.text-margin-bottom {
+    margin-bottom: 5rem;
+}
+
+
+.container-fields {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+}
+
+.field {
+    padding: 2rem;
+}
+
+.field label {
+    font-size: 2rem;
+}
+
+.field select {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #e1e1e1;
+    color: #000;
+}
+
+
+.text-result {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 1rem;
+}

@@ -1,0 +1,232 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+    /*1 rem = a 10px*/
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+/*Global*/
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-size: 1.6rem;
+    line-height: 2;
+    /*Base de 15 px*/
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Playfair", serif;
+    margin: 0 0 5rem 0;
+}
+
+
+h1 {
+    font-size: 5rem;
+}
+
+h2 {
+    font-size: 4rem;
+}
+
+h3 {
+    font-size: 3rem;
+}
+
+a {
+    text-decoration: none;
+    color: #000;
+}
+
+
+img {
+    /*Esto sirve para la imagen ya que le dice que solo tome el 100% del div o contenedor en el que se encuentra*/
+    max-width: 100%;
+    /*Cubre todo el ancho con el max-whit pero le falta en altura asi que eso se arregla con display block*/
+    display: block;
+}
+
+
+.btn {
+    background-color: #e99401;
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background-color .3s ease;
+    text-align: center;
+    border: none;
+}
+
+.btn:hover {
+    background-color: #dc8c02;
+    cursor: pointer;
+}
+
+
+
+/**Utilidades**/
+
+.text-center {
+    text-align: center;
+}
+
+
+.container {
+    max-width: 120rem;
+    margin: 0 auto;
+}
+
+
+.text-margin-top {
+    margin-top: 5rem;
+}
+
+.text-margin-bottom {
+    margin-bottom: 5rem;
+}
+
+
+
+
+
+
+
+.header {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url("../img/header.jpg");
+
+    background-position: 50%;
+    background-size: cover;
+    height: 20rem;
+}
+
+
+
+
+.container-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 20rem;
+}
+
+.container-img-header {
+    width: 30rem;
+}
+
+
+.footer {
+    background-color: #2c2c2c;
+    height: 20rem;
+}
+
+.container-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 15rem;
+}
+
+.copyright {
+    color: #fff;
+}
+
+.form {
+    max-width: 60rem;
+    margin: 0 auto;
+}
+
+.form fieldset {
+    border: 1px solid #000;
+    margin-bottom: 2rem;
+}
+
+.form legend {
+    background-color: #e99401;
+    width: 100%;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 1rem;
+    margin-bottom: 4rem;
+    color: #fff;
+}
+
+.field {
+    display: flex;
+    margin-bottom: 1rem;
+}
+
+.field label {
+    flex-basis: 10rem;
+}
+
+.field input[type="text"],
+.field input[type="tel"],
+.field input[type="email"],
+.field input:not([type="radio"]),
+.field textarea,
+.field select {
+    flex: 1;
+    border: 1px solid #e1e1e1;
+    padding: 1rem;
+}
+
+
+.alert {
+    text-align: center;
+    background-color: #ff0000;
+    color: #fff;
+    padding: 1rem;
+}
+
+.alertExits {
+    text-align: center;
+    padding: 1rem;
+    text-transform: uppercase;
+    background-color: #e99401;
+    color: #fff;
+    width: 60rem;
+    margin: 0 auto;
+    margin-top: 5rem;
+}
+
+.opacity {
+    opacity: 0.5;
+}
+
+.container-btn {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-reset {
+    background-color: #000;
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background-color .3s ease;
+    text-align: center;
+    border: none;
+    flex-basis: 40%;
+}
+
+.btn-reset:hover {
+    background-color: #454545;
+    cursor: pointer;
+}
+
+.container-spinner {
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+
+}
